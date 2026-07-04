@@ -1,0 +1,9 @@
+torch
+torchaudio
+transformers
+pandas
+tensorboard
+tokenizers
+torchcodec
+datasets
+soundfile
